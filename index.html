@@ -331,7 +331,7 @@ button { font: inherit; color: inherit; }
 /* ---------- 푸터 ---------- */
 .footer { background: var(--pine-deep); color: #D9E3D6; padding: 40px 0 30px; font-size: 14px; }
 .footer .foot-brand { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
-.footer .foot-brand img { width: 118px; height: auto; filter: brightness(1.1); }
+.footer .foot-brand img { width: 118px; height: auto; background: #F7F1E3; padding: 6px 10px; border-radius: 10px; }
 .footer .foot-brand strong { font-family: "Gowun Batang", serif; font-size: 20px; color: #FFF6E3; }
 .footer dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 0; }
 .footer dt { color: #9FB5A3; }
@@ -356,6 +356,12 @@ button { font: inherit; color: inherit; }
 .lightbox p { color: #F4EEDF; font-size: 14px; margin-top: 12px; text-align: center; }
 .lightbox button { position: absolute; top: 14px; right: 14px; width: 46px; height: 46px; border-radius: 50%; border: 0; background: rgba(255, 255, 255, .16); color: #fff; font-size: 24px; cursor: pointer; }
 
+@media (max-width: 420px) {
+  .field-row { grid-template-columns: 1fr; }
+  .bottom-bar a { font-size: 11.5px; padding: 8px 2px 7px; }
+  .bottom-bar a strong { font-size: 13.5px; }
+  .hero-inner { padding-top: 52px; }
+}
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { transition: none !important; animation: none !important; }
@@ -536,7 +542,7 @@ button { font: inherit; color: inherit; }
       <p>멀리서 오시는 가족이 하루라도 편히 쉬어 가실 수 있도록 준비했습니다. 수료식 일정에 맞춘 이른 입실, 수료식 후 당일 휴식은 전화로 미리 문의해 주세요.</p>
       <ul class="army-points">
         <li><b>이른 입실 문의</b>수료식·행사 시간에 맞춰 일찍 입실해야 한다면 전화로 미리 알려 주세요.</li>
-        <li><b>당일 퇴식(휴식) 문의</b>수료식 후 귀대 전까지 잠시 쉬어 갈 곳이 필요할 때도 편하게 전화 주세요.</li>
+        <li><b>당일 휴식 문의</b>수료식 후 귀대 전까지 잠시 쉬어 갈 곳이 필요할 때도 편하게 전화 주세요.</li>
         <li><b>전화·문자 직통</b><a href="tel:010-2580-7733" style="color:#FFE2A8;font-weight:600;">010-2580-7733</a> / <a href="tel:033-482-6832" style="color:#FFE2A8;font-weight:600;">033-482-6832</a></li>
       </ul>
       <a class="btn btn-gold" href="tel:010-2580-7733">📞 21사단 면회 문의하기</a>
