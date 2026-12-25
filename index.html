@@ -14,9 +14,9 @@
 <meta property="og:title" content="곽골약수펜션 — 양구 조용한 골짜기의 약수 펜션">
 <meta property="og:description" content="맑은 계곡·약수, 뜨끈한 난방, 바베큐장. 21사단 신병교육대 수료식·면회 가족 환영. 전화·문자 직통 예약 010-2580-7733.">
 <meta property="og:image" content="https://park7047.github.io/gwakgol-pension/images/hero.jpg">
-<meta property="og:image:width" content="800">
-<meta property="og:image:height" content="533">
-<meta property="og:image:alt" content="초록 산자락 아래 아늑하게 자리한 곽골약수펜션 통나무 객실">
+<meta property="og:image:width" content="1182">
+<meta property="og:image:height" content="628">
+<meta property="og:image:alt" content="하늘에서 내려다본 곽골약수펜션 전체 전경">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="images/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -141,10 +141,10 @@ button { font: inherit; color: inherit; }
 
 /* ---------- 히어로 ---------- */
 .hero { position: relative; color: #FFF9EC; overflow: hidden; background: #1E3327; }
-.hero-media { position: absolute; inset: 0; }
-.hero-media img { width: 100%; height: 100%; object-fit: cover; object-position: center 55%; }
-.hero-media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(16, 31, 22, .62) 0%, rgba(16, 31, 22, .42) 42%, rgba(16, 31, 22, .82) 100%); }
-.hero-inner { position: relative; padding: 64px 0 44px; }
+.hero-media { position: relative; }
+.hero-media img { display: block; width: 100%; height: auto; }
+.hero-media::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, rgba(16, 31, 22, 0) 58%, rgba(16, 31, 22, .55) 100%); }
+.hero-inner { position: relative; padding: 26px 0 38px; }
 .kicker { display: inline-flex; align-items: center; gap: 8px; font-size: 13.5px; letter-spacing: .14em; font-weight: 600; color: var(--gold); text-transform: none; }
 .kicker::before { content: ""; width: 26px; height: 1.5px; background: currentColor; }
 .hero h1 { font-size: clamp(31px, 7.4vw, 54px); margin: 14px 0 14px; color: #FFFAEF; text-shadow: 0 2px 18px rgba(0, 0, 0, .35); }
@@ -155,7 +155,14 @@ button { font: inherit; color: inherit; }
 .hero-facts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; }
 .hero-facts li { font-size: 13.5px; padding: 6px 12px; border-radius: 999px; background: rgba(255, 249, 236, .14); border: 1px solid rgba(255, 249, 236, .28); backdrop-filter: blur(3px); }
 .hero-ridge { display: block; width: 100%; height: 46px; margin-top: -1px; position: relative; }
-@media (min-width: 800px) { .hero-inner { padding: 110px 0 72px; } .hero-ridge { height: 84px; } }
+@media (min-width: 800px) {
+  .hero { min-height: clamp(560px, 40vw, 1000px); }
+  .hero-media { position: absolute; inset: 0; }
+  .hero-media img { width: 100%; height: 100%; object-fit: cover; object-position: 55% 68%; }
+  .hero-media::after { background: linear-gradient(180deg, rgba(16, 31, 22, .62) 0%, rgba(16, 31, 22, .42) 42%, rgba(16, 31, 22, .82) 100%); }
+  .hero-inner { padding: 110px 0 72px; }
+  .hero-ridge { height: 84px; }
+}
 
 /* ---------- 바로가기 띠 ---------- */
 .quick-strip { background: var(--pine); color: #F7F1E1; }
@@ -360,7 +367,6 @@ button { font: inherit; color: inherit; }
   .field-row { grid-template-columns: 1fr; }
   .bottom-bar a { font-size: 11.5px; padding: 8px 2px 7px; }
   .bottom-bar a strong { font-size: 13.5px; }
-  .hero-inner { padding-top: 52px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -411,7 +417,7 @@ button { font: inherit; color: inherit; }
   <!-- 히어로 -->
   <section class="hero" id="top">
     <div class="hero-media">
-      <img src="images/hero.jpg" alt="초록 산자락 아래 아늑하게 자리한 곽골약수펜션 통나무 객실" width="800" height="533" fetchpriority="high">
+      <img src="images/hero.jpg" alt="하늘에서 내려다본 곽골약수펜션 전체 전경" width="1182" height="628" fetchpriority="high">
     </div>
     <div class="wrap hero-inner">
       <span class="kicker">강원특별자치도 양구 · 국토정중앙</span>
